@@ -1,16 +1,13 @@
-## Hi there 👋
+# Savsak
 
-<!--
-**DUCKMUK/DUCKMUK** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My company focuses on digital marketing and website design. My development projects include websites, mobile apps, and web dashboards backed by APIs.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Area | Technologies |
+| --- | --- |
+| Client services | Digital marketing, website design |
+| Web | HTML, CSS, JavaScript, TypeScript, React |
+| Mobile | Flutter, Dart |
+| Backend | C#, .NET, REST APIs, OpenAPI |
+| Development workflow | Git, GitHub, Docker Compose |
